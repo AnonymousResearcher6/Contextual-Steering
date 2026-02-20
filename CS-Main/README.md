@@ -96,7 +96,7 @@ python src/exp_ret.py \
 
 A core hypothesis of this work is that neutral queries are geometrically closer to the ground truth evidence than biased queries. We validate this hypothesis by analyzing the interpolation trajectory between $q_{bias}$ and $q_{neutral}$.
 
-The script `validate_data.py` performs spherical interpolation ($\text{slerp}(q_{bias}, q_{neutral}, t)$) and measures the cosine similarity to the Gold Document at each step $t$.
+The script `validate_data.py` performs spherical interpolation $\text{slerp}(q_{bias}, q_{neutral}, t)$ and measures the cosine similarity to the Gold Document at each step $t$.
 
 ```bash
 python src/validate_data.py \
